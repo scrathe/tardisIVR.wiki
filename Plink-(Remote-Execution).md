@@ -14,7 +14,7 @@
 vi ~/.sabnzbd/scripts/tardisIVR/plink-tardisIVR.sh
 ```
 
-#### host
+#### Host
 * modify ```plink-tardisIVR.bat```
 * add plink.exe to windows $PATH
 * create SSH key (.ppk) and test authentication
