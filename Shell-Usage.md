@@ -10,7 +10,7 @@ $6=GROUP="alt.binaries.tardis"
 $7=STATUS="0"
 ```
 ##### tardisIVRvideo.sh adds an 8th argument
-This parameter is intended to allow you the option to just rename/tag the file and skip the transcode process. Useful when processing media you either already have in the desired format, or don't care.
+This parameter gives you the option to just rename/tag the file and skip the transcode process. Useful when processing media you either already have in the desired format, or don't care.
 ```
 $8=tag
 ```
