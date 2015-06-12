@@ -27,7 +27,7 @@ note: you won't be using sudo when installing. we want these apps to run-as non-
 git clone https://github.com/scrathe/tardisIVR.git ~/.sabnzbd/scripts/tardisIVR
 ```
 
-##### Mount windows shares
+##### Mount Windows Shares
 * Windows share: \\\servername\sharename
 * Linux mount:   /media/sharename
 
@@ -37,7 +37,7 @@ sudo vi /etc/fstab
 //tardis/c /media/tardis-c cifs noauto,rw,uid=elvie,credentials=/home/elvie/.smbcredentials,iocharset=utf8,file_mode=0770,dir_mode=0770,sec=ntlm 0 0
 ```
 
-##### Create and secure the .smbcredentials file
+##### Create and Secure the .smbcredentials File
 ```
 vi ~/.smbcredentials
 username=elvie
@@ -71,8 +71,8 @@ none            2.0G     0  2.0G   0% /run/shm
 //tardis/x      7.3T  5.6T  1.8T  76% /media/tardis-x
 ```
 
-### HandBrake install
-Project page; https://handbrake.fr
+### HandBrake Install
+https://handbrake.fr
 ```
 sudo apt-get install ubuntu-restricted-extras
 sudo apt-get install libdvdread4
@@ -84,20 +84,20 @@ sudo apt-get install handbrake-cli
 sudo ln -s /usr/bin/HandBrakeCLI /usr/bin/handbrake-cli
 ```
 
-### AtomicParsley install
-Project page; http://atomicparsley.sourceforge.net
+### AtomicParsley Install
+http://atomicparsley.sourceforge.net
 ```
 sudo apt-get install -y atomicparsley
 sudo ln -s /usr/bin/AtomicParsley /usr/bin/atomicparsley
 ```
 
-### tvnamer install
-project page; https://github.com/dbr/tvnamer
+### tvnamer Install
+https://github.com/dbr/tvnamer
 ```
 sudo apt-get install python-setuptools
 sudo easy_install tvnamer
 ```
-create template config
+Create Template Config
 ```
 tvnamer --save=~/.tvnamer.json
 ```
@@ -160,8 +160,8 @@ vi ~/.tvnamer.json
 }
 ```
 
-### SABnzbd:8080 install
-Project page; http://wiki.sabnzbd.org/start
+### SABnzbd:8080 Install
+http://wiki.sabnzbd.org/start
 ```
 echo "deb http://ppa.launchpad.net/jcfp/ppa/ubuntu $(lsb_release -c -s) main" | sudo tee -a /etc/apt/sources.list && sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:11371 --recv-keys 0x98703123E0F52B2BE16D586EF13930B14BB9F05F
 sudo apt-get update
@@ -170,8 +170,8 @@ sudo vi /etc/default/sabnzbdplus
 sudo update-rc.d sabnzbdplus defaults
 ```
 
-### SickBeard:8081 install
-Project page; http://sickbeard.com
+### SickBeard:8081 Install
+http://sickbeard.com
 ```
 cd ~
 git clone https://github.com/midgetspy/Sick-Beard.git .sickbeard
@@ -181,7 +181,7 @@ sudo chmod +x /etc/init.d/sickbeard
 sudo update-rc.d sickbeard defaults
 ```
 
-##### Change defaults
+##### Change Defaults
 ```
 sudo vi /etc/default/sickbeard
 #!/bin/bash
@@ -198,8 +198,8 @@ SB_DATA="/home/$SB_USER/.sickbeard"
 SB_PORT="8081"
 ```
 
-### CouchPotato:5050 install
-Project page; https://couchpota.to
+### CouchPotato:5050 Install
+https://couchpota.to
 
 Note: do not use ~/.couchpotato. The app reserves this folder for your settings.
 ```
@@ -211,7 +211,7 @@ sudo chmod +x /etc/init.d/couchpotato
 sudo update-rc.d couchpotato defaults
 ```
 
-##### Change defaults
+##### Change Defaults
 ```
 sudo vi /etc/default/couchpotato
 # COPY THIS FILE TO /etc/default/couchpotato
@@ -221,8 +221,8 @@ APP_PATH=/home/$RUN_AS/.couchpotato_v2
 ```
 Note possible bug: May need to restart couchpotato a few times after initial run
 
-### HeadPhones:8084 install
-Project page; https://github.com/rembo10/headphones
+### HeadPhones:8084 Install
+https://github.com/rembo10/headphones
 ```
 cd ~
 git clone https://github.com/rembo10/headphones.git .headphones
@@ -231,7 +231,7 @@ sudo chmod +x /etc/init.d/headphones
 sudo update-rc.d headphones defaults
 ```
 
-##### Change defaults
+##### Change Defaults
 ```
 sudo vi /etc/default/headphones
 #!/bin/bash
@@ -248,7 +248,7 @@ HP_HOME="/home/$HP_USER/.headphones"
 HP_DATA="/home/$HP_USER/.headphones"
 HP_PORT="8084"
 ```
-### SABstack service startup/shutdown oneliner
+### SABstack Service startup/shutdown Oneliner
 ```
 SERVICES="sabnzbdplus sickbeard couchpotato headphones" ; for i in $SERVICES ; do sudo service $i start ; done
 SERVICES="sabnzbdplus sickbeard couchpotato headphones" ; for i in $SERVICES ; do sudo service $i stop ; done
