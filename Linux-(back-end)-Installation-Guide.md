@@ -16,13 +16,13 @@ sudo usermod -a -G sudo elvie
 sudo groups elvie
 ```
 
-##### Install some prereqs
+##### Install Prerequisites
 ```
 sudo apt-get install -y avimerge genisoimage git openssh-server wget
 ```
 
 ##### Download tardisIVRvideo.sh to SABnzbd's script directory
-note: you won't be using sudo when installing. we want these apps to run-as non-root.
+Note: You won't be using sudo when installing. we want these apps to run-as non-root.
 ```
 git clone https://github.com/scrathe/tardisIVR.git ~/.sabnzbd/scripts/tardisIVR
 ```
@@ -47,8 +47,8 @@ domain=tardis
 ```
 chmod 600 ~/.smbcredentials
 ```
-##### /etc/fstab "noauto" setting
-use /etc/rc.local to delay mounting volumes until network is up
+##### Use the /etc/fstab "noauto" Setting
+Use /etc/rc.local to delay mounting volumes until network is up.
 ```
 sudo vi /etc/rc.local
 mount /media/tardis-c
