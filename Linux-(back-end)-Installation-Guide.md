@@ -7,28 +7,27 @@
 ### Linux back-end (ubuntu-12.04.2-server-amd64.iso)
 * Ubuntu 12.04 installation guide for SABnzbd, SickBeard, CouchPotato, HeadPhones
 
-##### first things first, on your Linux back-end, create/use a sudo enabled user e.g. elvie
+##### First things first, on your Linux back-end, create/use a sudo enabled user e.g. elvie
 ```
 sudo usermod -a -G sudo elvie
 ```
-##### check group membership (you may need to logout/in for new group membership)
+##### Check group membership (you may need to logout/in for new group membership)
 ```
 sudo groups elvie
 ```
 
-##### install some prereqs
+##### Install some prereqs
 ```
 sudo apt-get install -y avimerge genisoimage git openssh-server wget
 ```
 
-##### download tardisIVRvideo.sh to SABnzbd's script directory
+##### Download tardisIVRvideo.sh to SABnzbd's script directory
 note: you won't be using sudo when installing. we want these apps to run-as non-root.
 ```
 git clone https://github.com/scrathe/tardisIVR.git ~/.sabnzbd/scripts/tardisIVR
 ```
 
-##### mount windows shares
-* bug?  can not mount \\\server\c$ administrative share.  i suspect this is a new Win8 security default.
+##### Mount windows shares
 * Windows share: \\\servername\sharename
 * Linux mount:   /media/sharename
 
@@ -38,7 +37,7 @@ sudo vi /etc/fstab
 //tardis/c /media/tardis-c cifs noauto,rw,uid=elvie,credentials=/home/elvie/.smbcredentials,iocharset=utf8,file_mode=0770,dir_mode=0770,sec=ntlm 0 0
 ```
 
-##### create and secure the .smbcredentials file
+##### Create and secure the .smbcredentials file
 ```
 vi ~/.smbcredentials
 username=elvie
@@ -57,7 +56,7 @@ mount /media/tardis-x
 end
 ```
 
-##### mount
+##### Mount
 ```
 sudo mount /media/tardis-c
 sudo mount /media/tardis-x
@@ -72,8 +71,8 @@ none            2.0G     0  2.0G   0% /run/shm
 //tardis/x      7.3T  5.6T  1.8T  76% /media/tardis-x
 ```
 
-### handbrake install
-project page; https://handbrake.fr
+### HandBrake install
+Project page; https://handbrake.fr
 ```
 sudo apt-get install ubuntu-restricted-extras
 sudo apt-get install libdvdread4
@@ -85,8 +84,8 @@ sudo apt-get install handbrake-cli
 sudo ln -s /usr/bin/HandBrakeCLI /usr/bin/handbrake-cli
 ```
 
-### atomicparsley install
-project page; http://atomicparsley.sourceforge.net
+### AtomicParsley install
+Project page; http://atomicparsley.sourceforge.net
 ```
 sudo apt-get install -y atomicparsley
 sudo ln -s /usr/bin/AtomicParsley /usr/bin/atomicparsley
@@ -102,7 +101,7 @@ create template config
 ```
 tvnamer --save=~/.tvnamer.json
 ```
-example tvnamer config for naming syntax "show - SxxExx - episode name"
+Example tvnamer config for naming syntax "show - SxxExx - episode name"
 ```
 vi ~/.tvnamer.json
 ```
@@ -161,8 +160,8 @@ vi ~/.tvnamer.json
 }
 ```
 
-### sabnzbd:8080 install
-project page; http://wiki.sabnzbd.org/start
+### SABnzbd:8080 install
+Project page; http://wiki.sabnzbd.org/start
 ```
 echo "deb http://ppa.launchpad.net/jcfp/ppa/ubuntu $(lsb_release -c -s) main" | sudo tee -a /etc/apt/sources.list && sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:11371 --recv-keys 0x98703123E0F52B2BE16D586EF13930B14BB9F05F
 sudo apt-get update
@@ -171,8 +170,8 @@ sudo vi /etc/default/sabnzbdplus
 sudo update-rc.d sabnzbdplus defaults
 ```
 
-### sickbeard:8081 install
-project page; http://sickbeard.com
+### SickBeard:8081 install
+Project page; http://sickbeard.com
 ```
 cd ~
 git clone https://github.com/midgetspy/Sick-Beard.git .sickbeard
@@ -182,7 +181,7 @@ sudo chmod +x /etc/init.d/sickbeard
 sudo update-rc.d sickbeard defaults
 ```
 
-##### change defaults
+##### Change defaults
 ```
 sudo vi /etc/default/sickbeard
 #!/bin/bash
@@ -199,10 +198,10 @@ SB_DATA="/home/$SB_USER/.sickbeard"
 SB_PORT="8081"
 ```
 
-### couchpotato:5050 install
-project page; https://couchpota.to
+### CouchPotato:5050 install
+Project page; https://couchpota.to
 
-note: do not use ~/.couchpotato. app reserves this folder for your settings.
+Note: do not use ~/.couchpotato. The app reserves this folder for your settings.
 ```
 cd ~
 git clone https://github.com/RuudBurger/CouchPotatoServer.git .couchpotato_v2
@@ -212,7 +211,7 @@ sudo chmod +x /etc/init.d/couchpotato
 sudo update-rc.d couchpotato defaults
 ```
 
-##### change defaults
+##### Change defaults
 ```
 sudo vi /etc/default/couchpotato
 # COPY THIS FILE TO /etc/default/couchpotato
@@ -220,10 +219,10 @@ sudo vi /etc/default/couchpotato
 RUN_AS=elvie
 APP_PATH=/home/$RUN_AS/.couchpotato_v2
 ```
-bug:  may need to restart couchpotato a few times after initial run
+Note possible bug: May need to restart couchpotato a few times after initial run
 
-### headphones:8084 install
-project page; https://github.com/rembo10/headphones
+### HeadPhones:8084 install
+Project page; https://github.com/rembo10/headphones
 ```
 cd ~
 git clone https://github.com/rembo10/headphones.git .headphones
@@ -232,7 +231,7 @@ sudo chmod +x /etc/init.d/headphones
 sudo update-rc.d headphones defaults
 ```
 
-##### change defaults
+##### Change defaults
 ```
 sudo vi /etc/default/headphones
 #!/bin/bash
