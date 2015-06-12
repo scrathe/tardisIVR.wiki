@@ -1,4 +1,4 @@
-##### Note: This guide assumes a Win8 front-end/host, but can easily be modified.
+##### Note: This guide assumes a Win8 front-end/host, but can adapted to suit your environment.
 
 ### Windows front-end (Win8.x Pro/Ultimate w/ Hyper-V)
 * share your storage... \\\servername\sharename
