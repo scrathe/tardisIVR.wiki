@@ -7,11 +7,11 @@
 ### Linux back-end (ubuntu-12.04.2-server-amd64.iso)
 * Ubuntu 12.04 installation guide for SABnzbd, SickBeard, CouchPotato, HeadPhones
 
-First things first, on your Linux back-end, create/use a sudo enabled user e.g. elvie
+##### First things first, on your Linux back-end, create/use a sudo enabled user e.g. elvie
 ```
 sudo usermod -a -G sudo elvie
 ```
-Check group membership (you may need to logout/in for new group membership)
+##### Check group membership (you may need to logout/in for new group membership)
 ```
 sudo groups elvie
 ```
