@@ -1,4 +1,4 @@
-# Primer
+### Primer
 There are eight possible parameters that can be passed into the tardisIVRvideo.sh script. The first seven params are the standard defined by SABnzbd:
 ```
 $1=DIR="/media/tardis-x/media/Movies/Movie (2013)/"
