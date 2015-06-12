@@ -15,16 +15,18 @@ This parameter gives you the option to just rename/tag the file and skip the tra
 $8=tag
 ```
 ### Example Shell Usage
-Parameters `$1` and `$5` specified, the rest we pass `x`
 ```
 $1=DIR, $5=CATEGORY
 ```
 Param `$1` we invoke `pwd` to pass the current directory into the script.
+Param `$5` = `tv`
+The rest of the params = `x`
 ```
 cd /media/TV/Show Name/Season 01
-~/.sabnzbd/scripts/tardisIVR/tardisIVRvideo.sh "`pwd`" x x x tv x x
+~/.sabnzbd/scripts/tardisIVR/tardisIVRvideo.sh "`pwd`" x  x  x  tv  x  x
+                                                 $1   $2 $3 $4  $5 $6 $7
 ```
-**TV tag only**
+##### TV tag only
 ```
 $1=DIR, $5=CATEGORY, $8="tag"
 ```
@@ -32,12 +34,12 @@ $1=DIR, $5=CATEGORY, $8="tag"
 cd /media/TV/Show Name/Season 01
 ~/.sabnzbd/scripts/tardisIVR/tardisIVRvideo.sh "`pwd`" x x x tv x x tag
 ```
-**Movie encode and tag**
+##### Movie encode and tag
 ```
 cd /media/Movies/Movie Name (2013)
 ~/.sabnzbd/scripts/tardisIVR/tardisIVRvideo.sh "`pwd`" x x x movies x x
 ```
-**TV recurse thru Season XX directories and tag**
+##### TV recurse thru Season XX directories and tag
 ```
 cd /media/TV/Show Name
 for i in * ; do cd "`pwd`" && ~/.sabnzbd/scripts/tardisIVR/tardisIVRvideo.sh "$i" x x x tv x x tag ; done
