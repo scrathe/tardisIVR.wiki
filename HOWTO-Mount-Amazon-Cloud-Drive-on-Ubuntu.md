@@ -15,8 +15,10 @@ The "sync" process will launch lynx/etc shell browser to grab your oauth key fro
 acd_cli sync
 ```
 
-Copy/Paste and store your oauth data
-```vi ~/.cache/acd_cli/oauth_data```
+Copy/Paste and store your oauth data. Note: it will most likely have improper newline breaks. Fixup in your favorite text editor.
+```
+vi ~/.cache/acd_cli/oauth_data
+```
 
 
 ##### Add user to "fuse" group
