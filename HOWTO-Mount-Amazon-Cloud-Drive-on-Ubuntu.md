@@ -35,7 +35,7 @@ acd_cli mount /media/amazon
  -d     exclude duplicate files from upload
  -x     upload threads
 ```
-
+e.g. Upload your local ```/media/tardis-x/media/TV``` directory to the root of your Amazon Cloud Drive.
 ```
 acd_cli upload -d -x 4 /media/tardis-x/media/TV /
 ```
