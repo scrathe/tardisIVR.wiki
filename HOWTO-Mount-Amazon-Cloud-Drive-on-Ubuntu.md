@@ -11,7 +11,9 @@ sudo pip3 install --upgrade git+https://github.com/yadayada/acd_cli.git
 
 ##### Initiate "sync"
 The "sync" process will launch lynx/etc shell browser to grab your oauth key from Amazon.
-```acd_cli sync```
+```
+acd_cli sync
+```
 
 Copy/Paste and store your oauth data
 ```vi ~/.cache/acd_cli/oauth_data```
