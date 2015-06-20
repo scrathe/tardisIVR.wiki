@@ -30,7 +30,7 @@ e.g. mount the root of your Amazon Cloud drive to the ```/media/amazon``` direct
 acd_cli mount /media/amazon
 ```
 
-#### Upload
+##### Upload
 ```
  -d     exclude duplicate files from upload
  -x     upload threads
