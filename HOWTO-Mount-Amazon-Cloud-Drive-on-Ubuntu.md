@@ -1,15 +1,37 @@
-! source; https://github.com/yadayada/acd_cli
-
+##### Install Prerequisites
+```
 sudo apt-get install python3 python3-appdirs python3-dateutil python3-requests python3-sqlalchemy python3-pip
+```
 
+##### Install acd_cli
+```
 cd  ~
 sudo pip3 install --upgrade git+https://github.com/yadayada/acd_cli.git
+```
 
-! initiating the "sync" process will launch lynx/etc shell browser to grab your oauth key from Amazon
-acd_cli sync
+##### Initiate "sync"
+The "sync" process will launch lynx/etc shell browser to grab your oauth key from Amazon.
+```acd_cli sync```
 
-vi ~/.cache/acd_cli/oauth_data
+Copy/Paste and store your oauth data
+```vi ~/.cache/acd_cli/oauth_data```
 
-sudo addgroup elvie fuse
 
+##### Add user to "fuse" group
+```sudo addgroup <username> fuse```
+
+##### Mount
+e.g. mount the root of your Amazon Cloud drive to the ```/media/amazon``` directory
+```
+acd_cli mount /media/amazon
+```
+
+#### Upload
+```
+ -d     exclude duplicate files from upload
+ -x     upload threads
+```
+
+```
 acd_cli upload -d -x 4 /media/tardis-x/media/TV /
+```
