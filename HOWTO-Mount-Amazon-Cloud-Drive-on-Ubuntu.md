@@ -10,7 +10,7 @@ sudo pip3 install --upgrade git+https://github.com/yadayada/acd_cli.git
 ```
 
 ##### Initiate "sync"
-The "sync" process will launch lynx/etc shell browser to grab your oauth key from Amazon.
+The "sync" process will launch a browser (lynx/etc) to amazon.com and setup your oauth key.
 ```
 acd_cli sync
 ```
@@ -20,8 +20,7 @@ Copy/Paste and store your oauth data. Note: it will most likely have improper ne
 vi ~/.cache/acd_cli/oauth_data
 ```
 
-
-##### Add user to "fuse" group
+##### Add your user to the "fuse" group to allow mounting
 ```sudo addgroup <username> fuse```
 
 ##### Mount
