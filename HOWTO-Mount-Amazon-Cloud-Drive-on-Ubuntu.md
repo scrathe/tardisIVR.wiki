@@ -4,6 +4,7 @@ sudo apt-get install python3 python3-appdirs python3-dateutil python3-requests p
 ```
 
 ##### Install acd_cli
+https://github.com/yadayada/acd_cli
 ```
 cd  ~
 sudo pip3 install --upgrade git+https://github.com/yadayada/acd_cli.git
