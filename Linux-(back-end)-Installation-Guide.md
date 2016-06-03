@@ -18,7 +18,7 @@ sudo groups elvie
 
 ##### Install Prerequisites
 ```
-sudo apt-get install -y avimerge genisoimage git openssh-server wget
+sudo apt-get install -y avimerge genisoimage git openssh-server wget mediainfo
 ```
 
 ##### Download tardisIVRvideo.sh to SABnzbd's script directory
