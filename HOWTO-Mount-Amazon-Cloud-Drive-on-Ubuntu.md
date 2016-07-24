@@ -21,6 +21,8 @@ Copy/Paste and store your oauth data. Note: it will most likely have improper ne
 vi ~/.cache/acd_cli/oauth_data
 ```
 
+TIP: If your headless Linux box is using w3m, press S key to download the screen buffer displaying your oauth token to a file.
+
 ##### Add your user to the "fuse" group to allow mounting
 ```sudo addgroup <username> fuse```
 
