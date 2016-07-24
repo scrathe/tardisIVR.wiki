@@ -23,6 +23,16 @@ vi ~/.cache/acd_cli/oauth_data
 
 TIP: If your headless Linux box is using w3m, press S key to download the screen buffer displaying your oauth token to a file.
 
+The format of the oauth_data file should look like this. Make sure there's no white space after "Atza|"
+```
+{
+"access_token": "Atza|blahblah",
+"expires_in": 3600,
+"refresh_token": "Atzr|blahblah",
+"token_type": "bearer"
+}
+```
+
 ##### Add your user to the "fuse" group to allow mounting
 ```sudo addgroup <username> fuse```
 
