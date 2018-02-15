@@ -44,3 +44,7 @@ cd /media/Movies/Movie Name (2013)
 cd /media/TV/Show Name
 for i in * ; do cd "`pwd`" && ~/.sabnzbd/scripts/tardisIVR/tardisIVRvideo.sh "$i" x x x tv x x tag ; done
 ```
+##### Unrar Recursively
+```
+find . -name '*.rar' -execdir unrar e {} \;
+```
